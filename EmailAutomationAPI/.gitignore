@@ -1,0 +1,15 @@
+# Backend
+EmailAutomationAPI/bin/
+EmailAutomationAPI/obj/
+*.user
+*.log
+.env
+
+# Frontend
+email-automation-ui/node_modules/
+email-automation-ui/build/
+email-automation-ui/.env
+
+# General
+.vs/
+.vscode/

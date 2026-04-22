@@ -1,0 +1,26 @@
+# .NET
+bin/
+obj/
+.vs/
+
+# Node
+node_modules/
+build/
+dist/
+
+# Env files
+.env
+
+# Logs
+*.log
+
+# Backend
+EmailAutomationAPI/bin/
+EmailAutomationAPI/obj/
+
+# Frontend
+email-automation-ui/node_modules/
+email-automation-ui/build/
+
+# Editors
+.vscode/
